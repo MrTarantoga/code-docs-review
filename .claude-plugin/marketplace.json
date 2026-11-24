@@ -1,0 +1,11 @@
+{
+  "name": "code-docs-review",
+  "owner": { "name": "Goetz" },
+  "plugins": [
+    {
+      "name": "code-docs-review",
+      "source": "./",
+      "description": "Code, docs and comments review with a commit gate."
+    }
+  ]
+}

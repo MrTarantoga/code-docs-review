@@ -1,0 +1,8 @@
+{
+  "name": "code-docs-review",
+  "version": "1.0.0",
+  "description": "Reviews code, documentation and comments together (dead code, wrong references, contradictions, stale or missing comments), settles open questions with you in rounds, and gates git commit until the current changes were reviewed.",
+  "author": { "name": "Goetz" },
+  "license": "MIT",
+  "keywords": ["code-review", "documentation", "comments", "dead-code", "pre-commit", "consistency"]
+}

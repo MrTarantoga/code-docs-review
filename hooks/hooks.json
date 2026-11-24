@@ -1,0 +1,18 @@
+{
+  "description": "Blocks git commit until code-docs-review has reviewed the current working tree",
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Bash",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "bash \"${CLAUDE_PLUGIN_ROOT}/skills/code-docs-review/scripts/require_review.sh\"",
+            "timeout": 30,
+            "statusMessage": "Checking for a current code-docs-review"
+          }
+        ]
+      }
+    ]
+  }
+}
