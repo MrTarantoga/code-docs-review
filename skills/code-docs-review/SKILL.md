@@ -1,6 +1,7 @@
 ---
 name: code-docs-review
 description: Reviews code, documentation and comments of a repository together and fixes what it finds - overcomplex code, dead code/parameters/variables/dependencies, missing or wrong documentation (docs, READMEs, docstrings, file headers, config comments), wrong section/line/file references, statements that contradict the code or each other, config keys that differ between code, config files and docs, over-explaining or leftover comments, and missing comments. Open questions are settled with the user in grilling-style rounds. Use it whenever the user asks to rework, clean up, tidy or review new or changed code, asks whether comments or docs still describe the code, or asks about dead code, wrong references or doc consistency - even if they don't name this skill. It is mandatory before every commit: a hook blocks `git commit` until this review has run on the current state of the files.
+model: sonnet
 ---
 
 # Review code, docs and comments

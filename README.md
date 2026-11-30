@@ -45,6 +45,9 @@ eyeballing them.
 5. **Record:** writes a hash of the reviewed working tree to the repository's
    git dir and reports what changed, what stays open, and what was verified.
 
+The skill runs on Sonnet (`model: sonnet` in its `SKILL.md` frontmatter),
+whatever model the session uses; the session's model returns afterwards.
+
 ## The commit gate
 
 The plugin installs a `PreToolUse` hook that blocks every `git commit` Claude
